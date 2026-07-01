@@ -1,0 +1,100 @@
+{
+  "approval_gates": [],
+  "claim_boundaries": [
+    "Fixture-based review only unless a human approves real guest/source data.",
+    "Does not verify facts automatically.",
+    "Does not scrape, post, schedule, contact guests, or call remote APIs.",
+    "Human approval required before public questions, clips, captions, LinkedIn posts, or GitHub claims."
+  ],
+  "findings": [
+    {
+      "action": "Add source rows before moving questions into public review.",
+      "area": "evidence",
+      "message": "No evidence table was supplied.",
+      "severity": "critical"
+    },
+    {
+      "action": "Add approval gates for publishing, clipping, captions, and public claims.",
+      "area": "approval",
+      "message": "No human approval gates were supplied.",
+      "severity": "critical"
+    },
+    {
+      "action": "Add platform, privacy, AI, and public-claim risk notes.",
+      "area": "risk",
+      "message": "No risk review was supplied.",
+      "severity": "warning"
+    },
+    {
+      "action": "Add limits explaining what the tool does not verify or automate.",
+      "area": "limits",
+      "message": "No limits were supplied.",
+      "severity": "warning"
+    },
+    {
+      "action": "Add at least one source-probe question before public use.",
+      "area": "questions",
+      "message": "No questions directly ask for sources, evidence, proof, or claim support.",
+      "severity": "warning"
+    },
+    {
+      "action": "Review wording before publishing, clipping, or captioning.",
+      "area": "questions",
+      "message": "Some question wording touches risky public-claim terms.",
+      "severity": "warning"
+    },
+    {
+      "action": "Keep angles as drafts until evidence and wording are approved.",
+      "area": "short_form",
+      "message": "Some short-form angles contain risky public-claim terms.",
+      "severity": "warning"
+    }
+  ],
+  "generated_at": "2026-06-24T16:10:42+00:00",
+  "guest": "Example Guest",
+  "next_actions": [
+    "Fix critical findings before using this question set publicly.",
+    "Review every question against the source table before recording or publishing.",
+    "Keep short-form angles as drafts until exact captions are approved.",
+    "Route any public claims through content credibility review before posting."
+  ],
+  "question_reviews": [
+    {
+      "arc": "growth claims",
+      "intent": "Ask broad questions without proof context.",
+      "question": "How can creators promise certain-outcome viral growth?",
+      "readiness": "blocked-no-evidence",
+      "risky_public_claim_language": true,
+      "source_prompt": false
+    },
+    {
+      "arc": "growth claims",
+      "intent": "Ask broad questions without proof context.",
+      "question": "What should the audience copy from this strategy?",
+      "readiness": "blocked-no-evidence",
+      "risky_public_claim_language": false,
+      "source_prompt": false
+    }
+  ],
+  "score": 12,
+  "short_form_reviews": [
+    {
+      "angle": "Certain-outcome viral growth framework",
+      "requires_source_table": true,
+      "risky_public_claim_language": true,
+      "status": "needs-human-caption-approval"
+    }
+  ],
+  "source_summary": {
+    "evidence_rows": 0,
+    "question_arcs": 1,
+    "questions": 2,
+    "risk_rows": 0,
+    "short_form_angles": 1,
+    "source_probe_questions": 0
+  },
+  "status": "blocked-before-public-use",
+  "title": "Weak Creator Question Plan",
+  "topic": "Creator growth claims",
+  "workflow_role": "creator question output -> evidence review board -> approval packet -> human approval"
+}

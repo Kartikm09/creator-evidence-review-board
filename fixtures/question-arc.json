@@ -1,0 +1,165 @@
+{
+  "approval_gates": [
+    "Human approval before publishing question set.",
+    "Human approval before clipping, posting, or writing public captions.",
+    "Verify source rows before using claims in titles or hooks.",
+    "Do not include private guest data unless explicitly approved.",
+    "Do not imply paid work, adoption, or public-use results."
+  ],
+  "evidence_table": [
+    {
+      "label": "Sidepanel bridge export fixture",
+      "note": "Local fixture showing public-context export into approval bridge.",
+      "type": "repo artifact",
+      "use": "question evidence"
+    },
+    {
+      "label": "Service dashboard scope output",
+      "note": "Local service-scope matrix with evidence and risk gates.",
+      "type": "repo artifact",
+      "use": "question evidence"
+    },
+    {
+      "label": "Operating brief output",
+      "note": "Batch 05 memory-to-goal brief used as context.",
+      "type": "repo artifact",
+      "use": "question evidence"
+    },
+    {
+      "label": "Evidence: `youtube-credibility-sidepanel` exports bridge-ready JSON from public page text and pasted notes.",
+      "note": "Batch 05 context",
+      "type": "operating-brief",
+      "use": "workflow context"
+    },
+    {
+      "label": "Evidence: `sidepanel-radar-approval-bridge` turns exports into approval packets.",
+      "note": "Batch 05 context",
+      "type": "operating-brief",
+      "use": "workflow context"
+    },
+    {
+      "label": "Proof artifact: `content-credibility-radar` produces Markdown and JSON radar reports.",
+      "note": "Batch 05 context",
+      "type": "operating-brief",
+      "use": "workflow context"
+    },
+    {
+      "label": "Evidence: `youtube-credibility-sidepanel` exports bridge-ready JSON from public page text and pasted notes.",
+      "note": "scope evidence",
+      "type": "service-dashboard",
+      "use": "workflow context"
+    },
+    {
+      "label": "Evidence: `sidepanel-radar-approval-bridge` turns exports into approval packets.",
+      "note": "scope evidence",
+      "type": "service-dashboard",
+      "use": "workflow context"
+    },
+    {
+      "label": "Proof artifact: `content-credibility-radar` produces Markdown and JSON radar reports.",
+      "note": "scope evidence",
+      "type": "service-dashboard",
+      "use": "workflow context"
+    }
+  ],
+  "generated_at": "2026-06-24T15:52:30+00:00",
+  "guest": "Example Creator Researcher",
+  "limits": [
+    "Fixture-based creator workflow demo.",
+    "Does not verify facts automatically.",
+    "Does not use private guest data.",
+    "Does not post, schedule, scrape, or call external APIs."
+  ],
+  "question_arcs": [
+    {
+      "arc": "origin and context",
+      "intent": "Establish background without hype.",
+      "questions": [
+        "What first made AI-assisted creator credibility workflows worth serious attention for you?",
+        "What do people usually misunderstand about this area?",
+        "What evidence changed your mind most recently?"
+      ]
+    },
+    {
+      "arc": "evidence and tradeoffs",
+      "intent": "Separate proof, interpretation, and limits.",
+      "questions": [
+        "Which claim here has the strongest public evidence?",
+        "Where does the evidence become weaker or more contextual?",
+        "What would make you update your position?"
+      ]
+    },
+    {
+      "arc": "workflow and action",
+      "intent": "Turn insight into grounded practice.",
+      "questions": [
+        "If someone wanted to apply one idea from Example Creator Researcher, what should they try first?",
+        "What should they avoid overgeneralizing?",
+        "What checklist would keep the advice honest?"
+      ]
+    },
+    {
+      "arc": "claim-by-claim probe",
+      "intent": "Pressure-test the highest-impact statements.",
+      "questions": [
+        "What source best supports this claim: AI can help creators find source gaps before publishing.",
+        "What source best supports this claim: The strongest content workflow keeps human approval before public claims.",
+        "What source best supports this claim: Short-form clips are better when the evidence table is visible first."
+      ]
+    }
+  ],
+  "risk_review": [
+    {
+      "mitigation": "Ask for concrete workflow evidence, not vague automation claims.",
+      "risk": "ai"
+    },
+    {
+      "mitigation": "Browser automation needs permission review and no credential or cookie access.",
+      "risk": "browser"
+    },
+    {
+      "mitigation": "LinkedIn workflows need anti-spam and human-approval boundaries.",
+      "risk": "linkedin"
+    },
+    {
+      "mitigation": "YouTube workflows must use public context only unless explicit data rights exist.",
+      "risk": "youtube"
+    }
+  ],
+  "segment_plan": [
+    {
+      "approval_check": "Keep claim language source-backed before clipping or posting.",
+      "duration": "6-10 minutes",
+      "purpose": "Establish background without hype.",
+      "segment": "1. origin and context"
+    },
+    {
+      "approval_check": "Keep claim language source-backed before clipping or posting.",
+      "duration": "6-10 minutes",
+      "purpose": "Separate proof, interpretation, and limits.",
+      "segment": "2. evidence and tradeoffs"
+    },
+    {
+      "approval_check": "Keep claim language source-backed before clipping or posting.",
+      "duration": "6-10 minutes",
+      "purpose": "Turn insight into grounded practice.",
+      "segment": "3. workflow and action"
+    },
+    {
+      "approval_check": "Keep claim language source-backed before clipping or posting.",
+      "duration": "6-10 minutes",
+      "purpose": "Pressure-test the highest-impact statements.",
+      "segment": "4. claim-by-claim probe"
+    }
+  ],
+  "short_form_angles": [
+    "The most misunderstood part of AI-assisted creator credibility workflows",
+    "What evidence would change your mind about AI-assisted creator credibility workflows?",
+    "The strongest claim versus the weakest source",
+    "A practical checklist before applying the advice",
+    "One question that made the AI-assisted creator credibility workflows conversation more honest"
+  ],
+  "title": "Example Creator Researcher Question Forge",
+  "topic": "AI-assisted creator credibility workflows",
+  "workflow_role": "input/source -> agent/eval -> evidence -> synthesis/action -> human approval"
+}

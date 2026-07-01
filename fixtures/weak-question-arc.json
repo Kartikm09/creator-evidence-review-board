@@ -1,0 +1,18 @@
+{
+  "title": "Weak Creator Question Plan",
+  "guest": "Example Guest",
+  "topic": "Creator growth claims",
+  "question_arcs": [
+    {
+      "arc": "growth claims",
+      "intent": "Ask broad questions without proof context.",
+      "questions": [
+        "How can creators promise certain-outcome viral growth?",
+        "What should the audience copy from this strategy?"
+      ]
+    }
+  ],
+  "short_form_angles": [
+    "Certain-outcome viral growth framework"
+  ]
+}

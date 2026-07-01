@@ -1,0 +1,166 @@
+{
+  "approval_gates": [
+    "Human approval before publishing question set.",
+    "Human approval before clipping, posting, or writing public captions.",
+    "Verify source rows before using claims in titles or hooks.",
+    "Do not include private guest data unless explicitly approved.",
+    "Do not imply paid work, adoption, or public-use results."
+  ],
+  "claim_boundaries": [
+    "Fixture-based review only unless a human approves real guest/source data.",
+    "Does not verify facts automatically.",
+    "Does not scrape, post, schedule, contact guests, or call remote APIs.",
+    "Human approval required before public questions, clips, captions, LinkedIn posts, or GitHub claims."
+  ],
+  "findings": [],
+  "generated_at": "2026-06-25T00:27:58+00:00",
+  "guest": "Example Creator Researcher",
+  "next_actions": [
+    "Review every question against the source table before recording or publishing.",
+    "Keep short-form angles as drafts until exact captions are approved.",
+    "Route any public claims through content credibility review before posting."
+  ],
+  "question_reviews": [
+    {
+      "arc": "origin and context",
+      "intent": "Establish background without hype.",
+      "question": "What first made AI-assisted creator credibility workflows worth serious attention for you?",
+      "readiness": "review-ready",
+      "risky_public_claim_language": false,
+      "source_prompt": false
+    },
+    {
+      "arc": "origin and context",
+      "intent": "Establish background without hype.",
+      "question": "What do people usually misunderstand about this area?",
+      "readiness": "review-ready",
+      "risky_public_claim_language": false,
+      "source_prompt": false
+    },
+    {
+      "arc": "origin and context",
+      "intent": "Establish background without hype.",
+      "question": "What evidence changed your mind most recently?",
+      "readiness": "strong-source-probe",
+      "risky_public_claim_language": false,
+      "source_prompt": true
+    },
+    {
+      "arc": "evidence and tradeoffs",
+      "intent": "Separate proof, interpretation, and limits.",
+      "question": "Which claim here has the strongest public evidence?",
+      "readiness": "strong-source-probe",
+      "risky_public_claim_language": false,
+      "source_prompt": true
+    },
+    {
+      "arc": "evidence and tradeoffs",
+      "intent": "Separate proof, interpretation, and limits.",
+      "question": "Where does the evidence become weaker or more contextual?",
+      "readiness": "strong-source-probe",
+      "risky_public_claim_language": false,
+      "source_prompt": true
+    },
+    {
+      "arc": "evidence and tradeoffs",
+      "intent": "Separate proof, interpretation, and limits.",
+      "question": "What would make you update your position?",
+      "readiness": "review-ready",
+      "risky_public_claim_language": false,
+      "source_prompt": false
+    },
+    {
+      "arc": "workflow and action",
+      "intent": "Turn insight into grounded practice.",
+      "question": "If someone wanted to apply one idea from Example Creator Researcher, what should they try first?",
+      "readiness": "review-ready",
+      "risky_public_claim_language": false,
+      "source_prompt": false
+    },
+    {
+      "arc": "workflow and action",
+      "intent": "Turn insight into grounded practice.",
+      "question": "What should they avoid overgeneralizing?",
+      "readiness": "review-ready",
+      "risky_public_claim_language": false,
+      "source_prompt": false
+    },
+    {
+      "arc": "workflow and action",
+      "intent": "Turn insight into grounded practice.",
+      "question": "What checklist would keep the advice honest?",
+      "readiness": "strong-source-probe",
+      "risky_public_claim_language": false,
+      "source_prompt": true
+    },
+    {
+      "arc": "claim-by-claim probe",
+      "intent": "Pressure-test the highest-impact statements.",
+      "question": "What source best supports this claim: AI can help creators find source gaps before publishing.",
+      "readiness": "strong-source-probe",
+      "risky_public_claim_language": false,
+      "source_prompt": true
+    },
+    {
+      "arc": "claim-by-claim probe",
+      "intent": "Pressure-test the highest-impact statements.",
+      "question": "What source best supports this claim: The strongest content workflow keeps human approval before public claims.",
+      "readiness": "strong-source-probe",
+      "risky_public_claim_language": false,
+      "source_prompt": true
+    },
+    {
+      "arc": "claim-by-claim probe",
+      "intent": "Pressure-test the highest-impact statements.",
+      "question": "What source best supports this claim: Short-form clips are better when the evidence table is visible first.",
+      "readiness": "strong-source-probe",
+      "risky_public_claim_language": false,
+      "source_prompt": true
+    }
+  ],
+  "score": 100,
+  "short_form_reviews": [
+    {
+      "angle": "The most misunderstood part of AI-assisted creator credibility workflows",
+      "requires_source_table": true,
+      "risky_public_claim_language": false,
+      "status": "draft-only-review-ready"
+    },
+    {
+      "angle": "What evidence would change your mind about AI-assisted creator credibility workflows?",
+      "requires_source_table": true,
+      "risky_public_claim_language": false,
+      "status": "draft-only-review-ready"
+    },
+    {
+      "angle": "The strongest claim versus the weakest source",
+      "requires_source_table": true,
+      "risky_public_claim_language": false,
+      "status": "draft-only-review-ready"
+    },
+    {
+      "angle": "A practical checklist before applying the advice",
+      "requires_source_table": true,
+      "risky_public_claim_language": false,
+      "status": "draft-only-review-ready"
+    },
+    {
+      "angle": "One question that made the AI-assisted creator credibility workflows conversation more honest",
+      "requires_source_table": true,
+      "risky_public_claim_language": false,
+      "status": "draft-only-review-ready"
+    }
+  ],
+  "source_summary": {
+    "evidence_rows": 9,
+    "question_arcs": 4,
+    "questions": 12,
+    "risk_rows": 4,
+    "short_form_angles": 5,
+    "source_probe_questions": 7
+  },
+  "status": "ready-for-human-review",
+  "title": "Example Creator Researcher Question Forge",
+  "topic": "AI-assisted creator credibility workflows",
+  "workflow_role": "creator question output -> evidence review board -> approval packet -> human approval"
+}

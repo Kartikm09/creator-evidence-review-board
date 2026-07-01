@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creator-evidence-review-board"
+version = "0.1.0"
+description = "Local CLI for reviewing creator question plans before public use."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+creator-evidence-review-board = "creator_evidence_review_board.review:main"
